@@ -8,27 +8,27 @@ Questo esercizio è diviso in vari step, che vanno seguiti in maniera incrementa
 
 Dobbiamo realizzare un’applicazione web che ci aiuti a gestire la nostra pizzeria.
 
-[ ] Abbiamo bisogno di creare la prima pagina (index) dove mostriamo tutte le pizze che prepariamo. Nei prossimi giorni implementeremo il resto dei metodi per le CRUD.
+[x] Abbiamo bisogno di creare la prima pagina (index) dove mostriamo tutte le pizze che prepariamo. Nei prossimi giorni implementeremo il resto dei metodi per le CRUD.
 
-[ ] Una pizza avrà le seguenti informazioni :
+[x] Una pizza avrà le seguenti informazioni :
 
-- [ ] un id
-- [ ] un nome
-- [ ] una descrizione
-- [ ] una foto (url)
-- [ ] un prezzo
+- [x] un id
+- [x] un nome
+- [x] una descrizione
+- [x] una foto (url)
+- [x] un prezzo
 
-[ ] Creiamo:
+[x] Creiamo:
 
-- [ ] il database,
-- [ ] la repository
-- [ ] e l'entity per gestire le CRUD delle pizze.
+- [x] il database,
+- [x] la repository
+- [x] e l'entity per gestire le CRUD delle pizze.
 
-[ ] Implementiamo quindi il controller con il metodo index che restituisce una view per mostrare l’elenco delle pizze caricate dal database (possiamo creare una tabella con bootstrap o una qualche grafica a nostro piacimento che mostri questo elenco... con un po’ di creatività se vogliamo!)
+[x] Implementiamo quindi il controller con il metodo index che restituisce una view per mostrare l’elenco delle pizze caricate dal database (possiamo creare una tabella con bootstrap o una qualche grafica a nostro piacimento che mostri questo elenco... con un po’ di creatività se vogliamo!)
 
-[ ] L’elenco potrebbe essere vuoto: in quel caso dobbiamo mostrare un messaggio che indichi all’utente che non ci sono pizze presenti nella nostra applicazione.
+[x] L’elenco potrebbe essere vuoto: in quel caso dobbiamo mostrare un messaggio che indichi all’utente che non ci sono pizze presenti nella nostra applicazione.
 
-[ ] Gestiamo i componenti riutilizzabili con i fragments.
+[x] Gestiamo i componenti riutilizzabili con i fragments.
 
 ## Step 2
 
