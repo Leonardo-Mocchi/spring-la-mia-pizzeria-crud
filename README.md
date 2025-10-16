@@ -40,4 +40,4 @@ Dobbiamo realizzare un’applicazione web che ci aiuti a gestire la nostra pizze
 
 ## Step 3 - Bonus
 
-[ ] Nella pagina con l’elenco delle pizze aggiungiamo un campo di testo che se compilato filtrerà le pizze (lato server) aventi come titolo quello inserito dall’utente.
+[x] Nella pagina con l’elenco delle pizze aggiungiamo un campo di testo che se compilato filtrerà le pizze (lato server) aventi come titolo quello inserito dall’utente.

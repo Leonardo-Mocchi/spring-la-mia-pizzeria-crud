@@ -8,6 +8,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 
@@ -33,6 +34,18 @@ public class PizzaController {
 
         model.addAttribute("pizza", repository.findById(id).get());
         return "pizzas/show";
+    }
+
+    @GetMapping("/search")
+    public String searchByName(@RequestParam(name = "name") String name, Model model) {
+        List<Pizza> pizzas = repository.findByNameContaining(name);
+        if (name != null && !name.isEmpty()) {
+            pizzas = repository.findByNameContaining(name);
+        } else {
+            pizzas = repository.findAll();
+        }
+        model.addAttribute("pizzas", pizzas);
+        return "pizzas/index";
     }
 
 }
