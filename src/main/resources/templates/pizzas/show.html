@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <th:block th:replace="~{fragments/resources :: headTags}" />
+
+    <title>Pizza [[${pizza.name}]]</title>
+
+</head>
+
+<body class="bg-light-subtle text-light" th:style="|background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.9) 80%), url(${pizza.picture}) no-repeat center center fixed; background-size: cover;|">
+
+    <header>
+        <th:block th:replace="~{fragments/navbar :: navbar('home')}"></th:block>
+    </header>
+
+    <div class="container mt-5" style="min-height: 550px;">
+        <h1 class="fw-bold">Pizza [[${pizza.name}]]</h1>
+
+        <h3 class="pt-5 ">We only use the best ingredients * because we care **</h3>
+
+        <p class="pt-5">Our Selection of ingredients for the Pizza [[${pizza.name}]] includes:</p>
+        <h5 class="fst-italic">[[${pizza.description}]]</h5>
+        <a name="" id="" class="btn btn-light mt-5 px-5 py-2" th:href="@{/pizzas}" role="button">Wanna check the other pizzas?</a>
+    </div>
+
+
+
+    <div class="fs-6 text-dark-emphasis container">
+        <p class="m-0">*when available</p>
+        <p>** not really</p>
+    </div>
+    <th:block th:replace="~{fragments/resources :: footerDisclaimer}" />
+    <th:block th:replace="~{fragments/resources :: popper}" />
+</body>
+
+</html>

@@ -32,11 +32,11 @@ Dobbiamo realizzare un’applicazione web che ci aiuti a gestire la nostra pizze
 
 ## Step 2
 
-[ ] Mostriamo una singola pizza.
+[x] Mostriamo una singola pizza.
 
-[ ] Ogni pizza dell’elenco avrà quindi un pulsante che se cliccato ci porterà a una pagina che mostrerà i dettagli della pizza scelta. Dobbiamo quindi inviare l’id come parametro dell’URL, recuperarlo nel metodo del controller, caricare i dati della pizza ricercata e passarli come model.
+[x] Ogni pizza dell’elenco avrà quindi un pulsante che se cliccato ci porterà a una pagina che mostrerà i dettagli della pizza scelta. Dobbiamo quindi inviare l’id come parametro dell’URL, recuperarlo nel metodo del controller, caricare i dati della pizza ricercata e passarli come model.
 
-[ ] La view a quel punto li mostrerà all’utente con la grafica che preferiamo.
+[x] La view a quel punto li mostrerà all’utente con la grafica che preferiamo.
 
 ## Step 3 - Bonus
 
