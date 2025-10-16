@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <th:block th:replace="~{fragments/resources :: headTags}" />
+
+    <title>Our [[${howmany}]] Premium Pizzas</title>
+
+</head>
+
+<body class="bg-light-subtle text-dark">
+
+    <header>
+        <th:block th:replace="~{fragments/navbar :: navbar('home')}"></th:block>
+    </header>
+
+    <div class="container mt-5 ">
+        <h1>🍕 Our Premium choice of pizzas🍕</h1>
+
+
+        <div class="d-flex flex-wrap gap-4 my-5">
+
+            <div th:if="${pizzas}" th:each="pizza : ${pizzas}" th:object="${pizza}" th:class="${pizza.id % 2 == 0 ? 'bg-warning-subtle' : 'bg-danger-subtle'} + ' card'" style="width: calc(33.333% - 1rem);">
+                <img th:src="*{picture}" class="card-img-top" th:alt="*{name}">
+                <div class="card-body">
+                    <h3 class="card-title">Pizza <span th:text="*{name}" class="" /></h3>
+                    <div class="card-text">
+                        <p class="m-0 fst-italic" th:text="*{description}"></p>
+                        <p class="">Price: <span th:text="*{price}" class="ms-2"></span> €</p>
+                    </div>
+                    <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                </div>
+            </div>
+
+            <div th:unless="${pizzas}" class="w-100 d-flex align-items-start justify-content-center mt-0" style="min-height: 500px;">
+                <div class="container p-5 border border-3 border-warning rounded-3 bg-warning-subtle text-center" style="max-width: 900px;">
+                    <h1><span class="text-danger">Warning:</span> a very sad day for any Pizza Lover</h1>
+                    <p>
+                        There is currently a problem with our server that is preventing you from seeing any pizzas, please wait.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+    <th:block th:replace="~{fragments/resources :: footerDisclaimer}" />
+    <th:block th:replace="~{fragments/resources :: popper}" />
+</body>
+
+</html>

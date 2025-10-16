@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <th:block th:replace="~{fragments/resources :: headTags}" />
+
+    <title>Home Page</title>
+
+</head>
+
+<body class="bg-light-subtle text-dark">
+
+    <header>
+        <th:block th:replace="~{fragments/navbar :: navbar('home')}"></th:block>
+    </header>
+
+    <div class="container mt-5" style="min-height: 600px;">
+        <h1>🍕 Welcome to our Pizza Shop 🍕</h1>
+
+    </div>
+
+
+    <th:block th:replace="~{fragments/resources :: footerDisclaimer}" />
+    <th:block th:replace="~{fragments/resources :: popper}" />
+</body>
+
+</html>
