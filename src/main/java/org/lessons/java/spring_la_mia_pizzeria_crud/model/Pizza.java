@@ -12,6 +12,9 @@ import jakarta.validation.constraints.DecimalMax;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Digits;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
+import jakarta.validation.constraints.Size;
 
 @Entity
 @Table(name = "pizzas")
@@ -21,19 +24,24 @@ public class Pizza {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
 
-    @NotBlank(message = "Name must not be null, empty nor blank")
+    @NotBlank(message = "You CAN'T make a cool new Pizza without giving it a name!")
+    @Size(min = 2, max = 50, message = "Name must be within 2 and 50 characters long")
     private String name;
 
     @Lob
-    @NotBlank(message = "Description must not be null, empty nor blank")
+    @NotBlank(message = "We cannot make the pizza for you if you don't share the ingredients!")
+    @Size(min = 5, max = 100, message = "Ingredients must be within 5 and 100 characters long, if you have custom SPECIAL request, please contact us directly")
     private String description;
 
-    @NotBlank(message = "Picture must not be null, empty nor blank")
+    @NotBlank(message = "Image Link must not be null, empty nor blank")
+    @Size(min = 5, max = 255, message = "The Image Link must be within 5 and 255 characters long")
     private String picture;
 
-    @DecimalMin("0.00")
-    @DecimalMax("99.99")
-    @Digits(integer = 2, fraction = 2)
+    @NotNull(message = "Price cannot be null")
+    @Positive(message = "Price must be a positive number")
+    @DecimalMin(value = "0.00", inclusive = false, message = "Price must be set higher than 0")
+    @DecimalMax(value = "99.99", message = "Price cannot be set higher than 99.99")
+    @Digits(integer = 2, fraction = 2, message = "Price must include cents")
     private BigDecimal price;
 
     public Pizza() {
